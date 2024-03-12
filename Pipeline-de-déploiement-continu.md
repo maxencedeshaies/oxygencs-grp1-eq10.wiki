@@ -21,6 +21,6 @@ Cette étape fait tout simplement appel à [pytest](https://docs.pytest.org/en/8
 
 ## 3. Création et publication de l'image Docker
 
-Si l'étape 1 et 2 sont réussies, la dernière étape se lance également automatiquement.
+Si les étapes 1 et 2 sont réussies, la dernière étape se lance également automatiquement.
 
 La derniere étape s'occupe de créer une image Docker à partir du [Dockerfile](https://github.com/maxencedeshaies/metrics-h24-grp1-eq10/wiki/Construction-de-l'image-Docker) que nous avons mis en place. Une fois l'image créée, elle est publiée dans notre [repository Docker Hub](https://hub.docker.com/repository/docker/eq110/oxygencs-h24-gr1-eq10/general). L'image est taggée avec le tag _latest_ ainsi que le _id unique du run du workflow_ qui à créé l'image.
