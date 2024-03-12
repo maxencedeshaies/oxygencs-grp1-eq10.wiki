@@ -5,7 +5,7 @@
 
 [Modification du code source – Variable d’environnement](Modification-du-code-source-–-Variable-d’environnement)
 
-[Construction de l'image Docker](La-construction-de-l'image-Docker)
+[Construction de l'image Docker](Construction-de-l'image-Docker)
 
 ### Implémentation d'un pipeline de déploiement continu
 
