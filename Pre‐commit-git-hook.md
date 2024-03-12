@@ -1,4 +1,3 @@
-# Pre-commit git hook
 Pour éviter au maximum les échecs de pipelines sur GitHub ainsi que d'améliorer la qualité du code à la source, nous avons ajouter un hook pre-commit qui exécute plusieurs étapes de tests, analyse de code statique, linting ainsi que formattage du code de OxygenCS.
 
 ## Technologie utilisé pour le pre-commit
