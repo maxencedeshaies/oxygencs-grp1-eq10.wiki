@@ -11,4 +11,4 @@
 
 [Pre‐commit git hook](Pre‐commit-git-hook)
 
-[Pipeline de déploiement continu](https://github.com/maxencedeshaies/oxygencs-grp1-eq10/wiki/Pipeline-de-d%C3%A9ploiement)
+[Pipeline de déploiement continu](https://github.com/maxencedeshaies/oxygencs-grp1-eq10/wiki/Pipeline-de-d%C3%A9ploiement-continu)
