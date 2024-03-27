@@ -6,3 +6,9 @@ Dans ce wiki, vous allez trouver des informations concernant les modifications /
 - La sauvegarde d'informations de l'app vers la base de données ;
 - La construction de l'image Docker ;
 - L'implémentation d'un pipeline de déploiement continu.
+
+## Laboratoire 3
+- La configuration de notre environnement Kubernetes ;
+- Le déploiement de notre application dans Kubernetes
+- La configuration de Grafana ;
+- La justification de nos *dashboards* Grafana.
