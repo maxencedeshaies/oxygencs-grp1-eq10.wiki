@@ -11,10 +11,17 @@
 
 [Pre‐commit git hook](Pre‐commit-git-hook)
 
-[Pipeline de déploiement continu](https://github.com/maxencedeshaies/oxygencs-grp1-eq10/wiki/Pipeline-de-d%C3%A9ploiement-continu)
+[Pipeline de déploiement continu](Pipeline-de-déploiement-continu)
 
 ## Laboratoire 3
 ### Modifications en lien avec Kubernetes
 
+[Configuration de Kubernetes](Configuration-de-Kubernetes)
+
+[Déploiement de l'application sur Kubernetes](Déploiement-de-l'application-sur-Kubernetes)
 
 ### Modifications en lien avec Grafana
+
+[Configuration de Grafana](Configuration-de-Grafana)
+
+[Justification des dashboards Grafana](Justification-des-dashboards-Grafana)
