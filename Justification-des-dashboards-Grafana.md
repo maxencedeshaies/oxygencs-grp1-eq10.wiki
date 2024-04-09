@@ -49,6 +49,18 @@ Cette visualisation donne le lead time moyen des tâches complétées durant la 
 
 ![image](https://github.com/maxencedeshaies/oxygencs-grp1-eq10/assets/58046701/a9bb4eb5-23d1-498f-a7e7-2a3bbc81c89f)
 
+# Dashboard HVAC
+Ce dashboard affiche les données de la température et des événements enregistrés par l'application _oxygencs_. L'avantage de ce dashboard est qu'il peut être configuré pour se rafraîchir automatiquement toutes les 5 secondes, ce qui permet de visualiser les données en temps réél. Ce dashboard est composé de deux visualisation. Tout comme le dashboard précédent, il est aussi possible d'afficher les données pour une période spécifique.
+
+## Actions HVAC
+Cette visualisation est un tableau qui affiche les événements HVAC qui ont été déclenchés pour manipuler la pièce de la température. Ce tableau affiche le temps de l'événement, le nom de l'action, la température au moment de l'événement, ainsi que la température visée par l'évenement.
+
+![image](https://github.com/maxencedeshaies/oxygencs-grp1-eq10/assets/58046701/8659d9a7-bbef-4e2d-b257-280d615673ad)
+
+## Température
+Cette visualsation affiche la variation de la température de la pièce au fil du temps, ainsi que la valeur de la dernière température enregistrée.
+
+![image](https://github.com/maxencedeshaies/oxygencs-grp1-eq10/assets/58046701/75ceacb2-a07a-4352-9501-a6d6982e7503)
 
 
 
