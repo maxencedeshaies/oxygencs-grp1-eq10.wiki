@@ -13,7 +13,7 @@ Ensuite, il faut choisir une source de données PostgreSQL. Cela mène à une au
 
 ![image](https://github.com/maxencedeshaies/oxygencs-grp1-eq10/assets/58046701/58c3c351-f20a-4cf8-acc8-858eec06f227)
 
-Cette source de données donne directement accès aux tables de cette base de données à partir de Grafana
+Cette source de données donne directement accès aux tables de cette base de données à partir de Grafana. À partir de cette source de données, il faut ensuite créer des _dashboards_, composés de _vizualisations_.
 
 # Ajout d'une visualisation
 Pour afficher des données dans Grafana, il faut ajouter des _Dashboards_. Ces dashboards sont composés de composants appelés _Vizualisation_ . Ces composants vont chercher des données à partir d'un query SQL et transforment ces données afin de les afficher sous forme d'un graphique, d'une table ou simplement sous la forme d'une statistique.
