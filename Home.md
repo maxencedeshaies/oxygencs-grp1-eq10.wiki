@@ -10,6 +10,5 @@ Dans ce wiki, vous allez trouver des informations concernant les modifications /
 ## Laboratoire 3
 - La configuration de notre environnement Kubernetes ;
 - Le déploiement de notre application dans Kubernetes ;
-- La configuration du déploiement automatique de nos applications vers Kubernetes ;
 - La configuration de Grafana ;
 - La justification de nos *dashboards* Grafana.
