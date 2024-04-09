@@ -1,1 +1,1 @@
-[insert stuff here]
+Afin de déployer notre application, ne faisons que continuer le pipeline que nous avons précédemment commencé pour la deuxième itération de ce labo. En cas de besoin, veuillez vous référer à la page [Pipeline de déploiement continu](Pipeline-de-déploiement-continu). En résumé, une fois qu'une image Docker est publiée, nous allons effectuer un redéploiement complet de nos applications sur notre environnement Kubernetes. Tout comme le restant de notre pipeline de déploiement continu, cette étape ce fait grâce à GitHub Actions.
