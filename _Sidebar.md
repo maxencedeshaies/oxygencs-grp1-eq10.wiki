@@ -16,7 +16,7 @@
 ## Laboratoire 3
 ### Modifications en lien avec Kubernetes
 
-[Déploiement de HVAC Controller sur Kubernetes](https://github.com/maxencedeshaies/oxygencs-grp1-eq10/wiki/D%C3%A9ploiement-de-HVAC-Controller-sur-le-cluster-Kubernetes)
+[Déploiement de HVAC Controller sur Kubernetes](Déploiement-de-HVAC-Controller-sur-le-cluster-Kubernetes)
 
 [Déploiement de l'application sur Kubernetes](Déploiement-de-l'application-sur-Kubernetes)
 
