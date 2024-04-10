@@ -4,7 +4,7 @@ Nous avons déployer HVAC Controller sur le cluster Kubernetes en créant un dé
 ## ConfigMap et Secrets
 La ConfigMap et les Secrets ont le nom **oxygencs**. Ils sont injectés comme variables d'environnement lors du déploiement de l'application.
 La ConfigMap contient les variables suivantes: HOST, T_MAX et T_MIN. 
-Les Secrets contient les variables suivantes: DATABASE_URL et TOKEN.
+Les Secrets contiennent les variables suivantes: DATABASE_URL et TOKEN.
 
 ## Configuration du déploiement
 L'application est déployer sur le cluster en utilisant la configuration suivante: 
