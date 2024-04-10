@@ -18,8 +18,6 @@
 
 [Déploiement de HVAC Controller sur Kubernetes](https://github.com/maxencedeshaies/oxygencs-grp1-eq10/wiki/D%C3%A9ploiement-de-HVAC-Controller-sur-le-cluster-Kubernetes)
 
-[Configuration de Kubernetes](Configuration-de-Kubernetes)
-
 [Déploiement de l'application sur Kubernetes](Déploiement-de-l'application-sur-Kubernetes)
 
 ### Modifications en lien avec Grafana
